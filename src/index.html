@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#050509">
+<title>Portfolio · Portrait &amp; mind map</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23c9b9ff' d='M20 0Q22 18 40 20Q22 22 20 40Q18 22 0 20Q18 18 20 0'/%3E%3C/svg%3E">
+<style>/* STYLE */</style>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="pencil" viewBox="0 0 24 24"><path d="m4 16 12-12a3 3 0 0 1 4 4L8 20l-5 1ZM14 6l4 4"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><rect x="5" y="3" width="15" height="18" rx="2"/><path d="M3 8h4m-4 4h4m-4 4h4M10 8h6m-6 4h4"/></symbol>
+<symbol id="mouse" viewBox="0 0 24 24"><rect x="5.5" y="2" width="13" height="20" rx="6.5"/><path d="M12 6v4"/></symbol>
+<symbol id="graph" viewBox="0 0 24 24"><circle cx="5" cy="13" r="2.4"/><circle cx="14" cy="5" r="2.4"/><circle cx="19" cy="17" r="2.4"/><path d="m7 11 5-4m-5 7 10 3m-2-10 3 8"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+<symbol id="send" viewBox="0 0 24 24"><path d="m3.5 4 17 8-17 8 2.4-8zM6 12h14"/></symbol>
+<symbol id="spark" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M10 2Q11 12 20 13Q11 14 10 24Q9 14 0 13Q9 12 10 2m9-2q0 5 5 5-5 0-5 5Q18 5 14 5q4 0 5-5"/></symbol>
+<symbol id="mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3"/></symbol>
+<symbol id="save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+</svg>
+<main>
+<canvas aria-hidden="true" id="sky"></canvas>
+<canvas aria-hidden="true" id="links"></canvas>
+<div id="stage" role="img" aria-label="Full-body particle portrait in a suit, holding a phone. Explore the mind map to watch the particles form a brain."><canvas id="glow"></canvas><canvas id="portrait"></canvas></div>
+<header>
+<button class="brand" id="home" aria-label="Return to portrait"><svg viewBox="0 0 44 44" id="mark" aria-hidden="true"></svg>Portfolio</button>
+<div class="right"><button id="sound" aria-pressed="false"><i><b></b><b></b><b></b><b></b><b></b></i><span>Sound off</span></button>
+<button id="menu" aria-haspopup="dialog">Menu <i></i></button></div>
+</header>
+<nav id="network" aria-label="Portfolio sections"></nav>
+<section class="welcome">
+<h1>Hello, I’m <em id="name">Your Name</em><em>.</em></h1>
+<p id="intro"></p>
+<form id="ask" aria-label="Portfolio questions">
+<svg class="spark"><use href="#spark"/></svg><input type="text" id="question" aria-label="Ask about this portfolio" placeholder="Ask me anything..." maxlength="240" autocomplete="off">
+<button id="speak" type="button" aria-label="Ask with your voice" title="Ask with your voice"><svg><use href="#mic"/></svg></button>
+<button type="submit" id="sendButton" aria-label="Ask question"><svg><use href="#send"/></svg></button>
+</form>
+</section>
+<footer>
+<button id="edit" class="owner"><svg><use href="#pencil"/></svg>Edit template</button>
+<button id="switch" aria-pressed="false"><svg><use href="#graph"/></svg><span>Explore mind map</span></button>
+<button id="planner" class="owner"><svg><use href="#book"/></svg>Key planner</button>
+</footer>
+</main>
+<dialog aria-labelledby="panelTitle" id="panel">
+<div class="panelbar"><span id="kicker"></span><button id="closePanel" aria-label="Close"><svg><use href="#close"/></svg></button></div>
+<div id="inner"></div>
+</dialog>
+<div id="toast" role="status"></div>
+<script type="application/json" id="seed">{"values":{},"viewer":false}</script>
+<script>/* SCENE */</script>
+<script>/* APP */</script>
+</body>
+</html>
