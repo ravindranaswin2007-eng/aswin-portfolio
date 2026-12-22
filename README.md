@@ -1,19 +1,16 @@
-# Particle portfolio
+# Aswin R — Cricket portfolio
 
-A personal portfolio template with a full-body portrait made of 26,508 particles. The same points move into a rotatable brain and back. The six sections cover a profile, projects, education, skills, milestones and contact details.
+Open `index.html` in a current browser or serve this directory with any static host. All imagery, code, icons and fonts are local. The site needs no API keys, packages or build step.
 
-## Open the site
+The first visit in a tab starts a short animated cricket shot. Choose **Replay intro** to play it again. The sound control enables synthesised stadium ambience and a contact sound. Reduced motion skips the automatic opening. Project selection supports clicks, touch swipes and arrow keys.
 
-Open `index.html` in a browser, or serve the repository root as a static site. No dependencies or API keys are required. Select **Explore mind map**, scroll or swipe up to change views. Select a star to inspect a section.
+## Editing
 
-## Edit the content
+- `index.html` contains the profile, project previews, recognition and public contact links.
+- `styles.css` contains the theme, animation and responsive layouts.
+- `app.js` contains the case studies, destination links and interaction logic.
+- `innings.js` draws the batter, bat swing, ball trajectory and impact effects on a canvas.
+- `assets/` includes Aswin’s existing portfolio portrait, illustrated cricket campaign imagery, the AR mark and font files. The cricket and trophy scenes are conceptual artwork. The project cards are illustrative mockups.
 
-Use **Edit template** to fill in your details. The editor stores drafts in the current browser. Use **Save backup** to move a draft between devices. **Download HTML** creates a standalone viewer with filled sections once a name, project and contact method are present. Changes in the browser do not update this repository.
+Barlow Condensed and DM Sans are distributed under the SIL Open Font License. Both licences are included in `assets/`.
 
-The question box searches filled sections locally. Voice input requires browser support and microphone permission.
-
-## Build from source
-
-Run `node build.cjs` from the project root after changing the files in `src/`. This recreates the standalone `index.html`. The renderer uses `src/pose.bin`, a precomputed point cloud with five signed 16-bit little-endian values per point for position, brightness and colour. The original photograph is excluded. The visible pose can still be reproduced from these points.
-
-DM Sans and Lora are included under their respective SIL Open Font Licenses in `dm-sans.txt` and `lora.txt`.
