@@ -13,7 +13,6 @@
   <meta property="og:type" content="website">
   <link rel="preload" href="assets/BarlowCondensed_700Bold.woff" as="font" type="font/woff" crossorigin>
   <link rel="stylesheet" href="styles.css">
-  <script src="innings.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -25,7 +24,8 @@
     <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3 1.7h18a1.4 1.4 0 0 1 1.4 1.4V21a1.4 1.4 0 0 1-1.4 1.4H3A1.4 1.4 0 0 1 1.6 21V3.1A1.4 1.4 0 0 1 3 1.7ZM5 9.5h3V19H5Zm1.47-4.86a1.73 1.73 0 1 0 0 3.46 1.73 1.73 0 0 0 0-3.46ZM10.1 9.5H13v1.31c.47-.89 1.46-1.56 2.91-1.56 3.07 0 3.62 1.98 3.62 4.57V19h-3v-4.58c0-1.1-.04-2.53-1.54-2.53s-1.86 1.2-1.86 2.45V19H10.1Z"/></symbol>
     <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20.2 10c0 5.8-8.2 12-8.2 12S3.8 15.8 3.8 10a8.2 8.2 0 1 1 16.4 0Z"/><circle cx="12" cy="10" r="2.9"/></symbol>
     <symbol id="i-grid" viewBox="0 0 24 24"><g stroke="none" fill="currentColor"><rect x="2" y="2" width="8.3" height="8.3" rx="2"/><rect x="13.7" y="2" width="8.3" height="8.3" rx="2"/><rect x="2" y="13.7" width="8.3" height="8.3" rx="2"/><rect x="13.7" y="13.7" width="8.3" height="8.3" rx="2"/></g></symbol>
-    <symbol id="i-play" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M6 4a1.7 1.7 0 0 1 2.55-1.47l13 8a1.7 1.7 0 0 1 0 2.94l-13 8A1.7 1.7 0 0 1 6 20Z"/></symbol>
+    <symbol id="i-quote" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M10.5 4C5 5.7 2 10.4 2 15.1V20h8.4v-8H6.9c.6-2.5 2.1-4.2 4.7-5.5zm10.4 0c-5.5 1.7-8.5 6.4-8.5 11.1V20h8.4v-8h-3.5c.6-2.5 2.1-4.2 4.7-5.5z"/></symbol>
+    <symbol id="i-diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
     <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 3h12v5c0 4.5-2.9 8-6 8s-6-3.5-6-8Zm0 2H2q0 8 5.5 8M18 5h4q0 8-5.5 8M12 16v4m-5 1h10"/><path d="M9 21q2-1 3-3 1 2 3 3"/></symbol>
     <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2.4"/><path d="M15 5.8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h.8"/></symbol>
     <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
@@ -72,7 +72,7 @@
         <a href="#about" class="stat team"><small>Team</small><strong>Insight X</strong></a>
         <a href="#projects" class="stat"><small>Projects</small><strong>04</strong></a>
         <a href="#highlights" class="stat"><small>Wins</small><strong>02</strong></a>
-        <button type="button" id="replay" class="replay" aria-label="Play cricket intro" aria-haspopup="dialog"><span class="circle"><svg class="icon"><use href="#i-play"/></svg></span><span>Play intro</span></button>
+        <a href="#highlights" class="mindset-link" aria-label="My mindset and highlights"><span class="circle"><svg class="icon" aria-hidden="true"><use href="#i-quote"/></svg></span><span>My mindset</span></a>
       </aside>
     </section>
 
@@ -138,8 +138,14 @@
     </section>
 
     <section id="highlights" class="page" aria-labelledby="highlights-heading">
-      <div class="trophy-art" aria-hidden="true"></div>
-      <div class="wrap">
+      <div class="wrap achievement-grid">
+        <figure class="century reveal">
+          <img src="assets/century-03.webp" width="1254" height="1254" fetchpriority="low" decoding="async" alt="Back view of a batter in an ASWIN 03 jersey raising his bat and helmet to celebrate a century.">
+          <figcaption>
+            <blockquote>“To me, discipline is leaving the same ball <em>on 99</em> that I’d leave <em>on zero.</em>”</blockquote>
+            <button type="button" class="mindset-case" aria-haspopup="dialog" aria-controls="project-modal">Why FINNA flagged ₹2,000 in our demo <svg class="icon" aria-hidden="true"><use href="#i-diagonal"/></svg></button>
+          </figcaption>
+        </figure>
         <div class="honours reveal">
           <p class="eyebrow"><i class="slashes"></i>Awards &amp; finals</p>
           <h2 id="highlights-heading">Highlights<em>.</em></h2>
@@ -184,21 +190,6 @@
     <h2 id="case-title"></h2>
     <div id="case-body"></div>
     <a target="_blank" rel="noopener noreferrer" id="case-link" class="primary"></a>
-  </dialog>
-
-  <dialog class="intro" id="intro" aria-label="Aswin’s cricket intro">
-    <div class="film">
-      <video id="drive" playsinline muted preload="none" aria-label="A batter plays a lofted drive for six under floodlights." src="assets/lofted-drive.mp4"></video>
-      <canvas id="pitch" hidden aria-label="A batsman plays a lofted drive for six in a floodlit stadium."></canvas>
-      <img id="ending" src="assets/finish-03.webp" alt="Aswin 03 on the back of the jersey" loading="lazy">
-      <span class="result" aria-hidden="true">SIX!</span>
-      <div class="caption"><i class="slashes"></i>ASWIN R <span>03</span></div>
-      <div class="controls">
-        <button id="sound" class="glass circle" type="button" aria-label="Stadium sound" aria-pressed="false" title="Turn on stadium sound"><i></i><i></i><i></i><i></i><i></i></button>
-        <button type="button" id="skip-intro" class="glass">Skip intro</button>
-      </div>
-      <div class="duration"></div>
-    </div>
   </dialog>
 </body>
 </html>

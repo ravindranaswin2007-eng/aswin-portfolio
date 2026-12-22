@@ -184,8 +184,8 @@
     }
     swipe=null;
   },{passive:true});
-  $('#open-project').addEventListener('click',() => {
-    const data = projects[stage.dataset.active];
+  function openCaseStudy(key){
+    const data = projects[key];
     $('#case-title').textContent = data.name;
     $('#case-body').replaceChildren(...data.story.flatMap(([heading,paragraph])=>[
       Object.assign(document.createElement('h3'),{textContent:heading}),
@@ -196,7 +196,9 @@
     modal.showModal();
     $('#close-project').focus({preventScroll:true});
     modal.scrollTop = 0;
-  });
+  }
+  $('#open-project').addEventListener('click',()=>openCaseStudy(stage.dataset.active));
+  $('.mindset-case').addEventListener('click',()=>openCaseStudy('finna'));
   $('#close-project').onclick = () => modal.close();
   modal.addEventListener('click', e => {
     const r=modal.getBoundingClientRect();
@@ -264,7 +266,7 @@
   }
   function updateMotion(){
     cancelAnimationFrame(frame);
-    if(!reduced.matches && inView && !document.hidden && !$('#intro').open) frame=requestAnimationFrame(paint);
+    if(!reduced.matches && inView && !document.hidden) frame=requestAnimationFrame(paint);
   }
   addEventListener('pointermove',e=>{
     if(e.pointerType==='mouse' && inView){
@@ -275,7 +277,6 @@
   addEventListener('resize',resize);
   document.addEventListener('visibilitychange',updateMotion);
   reduced.addEventListener('change',updateMotion);
-  document.addEventListener('inningschange',updateMotion);
   if ('IntersectionObserver' in window) {
     new IntersectionObserver(([e]) => {inView=e.isIntersecting;updateMotion()}).observe(match);
   } else updateMotion();
