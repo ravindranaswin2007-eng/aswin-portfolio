@@ -1,16 +1,22 @@
-# Aswin R — Cricket portfolio
+# Aswin R — FinTech, product and business analytics
 
-Open `index.html` in a current browser or serve this directory with any static host. All imagery, code, icons and fonts are local. The site needs no API keys, packages or build step.
+This is a static portfolio for Aswin R, a B.Tech student in Computer Science and Business Systems at Rajalakshmi Institute of Technology, Chennai.
 
-The first visit in a tab starts a short animated cricket shot. Choose **Replay intro** to play it again. The sound control enables synthesised stadium ambience and a contact sound. Reduced motion skips the automatic opening. Project selection supports clicks, touch swipes and arrow keys.
+Open `index.html` or serve this directory with a static web server. There is no build step, remote font dependency, tracking script or API key.
+
+## Explore the portfolio
+
+- The opening scorecard links to projects, education and awards. The one-page résumé is available on the first screen.
+- Select a project or swipe across the preview. Each case study explains the problem, Aswin’s part in the work, a design decision and its outcome. The FINNA example uses simulated deposits. It never collects bank information or makes credit decisions.
+- **Play intro** opens a short cricket film. Sound starts muted. Use the waveform to enable sound or press Escape to close. Visitors can use the entire portfolio without playing the film.
+- Reduced motion preferences disable decorative motion and smooth scrolling.
 
 ## Editing
 
-- `index.html` contains the profile, project previews, recognition and public contact links.
-- `styles.css` contains the theme, animation and responsive layouts.
-- `app.js` contains the case studies, destination links and interaction logic.
-- `innings.js` draws the batter, bat swing, ball trajectory and impact effects on a canvas.
-- `assets/` includes Aswin’s existing portfolio portrait, illustrated cricket campaign imagery, the AR mark and font files. The cricket and trophy scenes are conceptual artwork. The project cards are illustrative mockups.
+- `index.html` contains profile details, project previews, awards and contact links.
+- `app.js` contains case studies, links, the interactive FINNA example and navigation.
+- `styles.css` controls the layouts, colours and motion.
+- `innings.js` runs the optional video and the fallback frame sequence.
+- `assets/` includes the résumé, original About portrait, illustrative project and cricket imagery, the AR mark, video and fonts. The No. 03 portrait was created from Aswin’s photo. The batting clip was generated with HeyGen Video 1. The sporting imagery is illustrative.
 
 Barlow Condensed and DM Sans are distributed under the SIL Open Font License. Both licences are included in `assets/`.
-

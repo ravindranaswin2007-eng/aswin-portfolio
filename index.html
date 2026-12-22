@@ -4,11 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#030914">
-  <title>Aswin R — FinTech &amp; Product | Chennai</title>
+  <title>Aswin R — FinTech, Product &amp; Business Analytics</title>
   <meta name="description" content="I’m Aswin R, a Computer Science and Business Systems student in Chennai. Explore FINNA, ReWare, LiftPassport and my work with Team Insight X.">
   <link rel="icon" type="image/svg+xml" href="assets/ar.svg">
-  <link rel="preload" href="assets/six.webp" as="image" fetchpriority="high">
-  <link rel="preload" href="assets/ground.webp" as="image">
+  <link rel="preload" href="assets/aswin-03.webp" as="image" fetchpriority="high">
+  <meta property="og:title" content="Aswin R — FinTech, Product &amp; Business Analytics">
+  <meta property="og:description" content="Meet the student behind Team Insight X’s FINNA pitch. Explore four projects, an interactive product example and my résumé.">
+  <meta property="og:type" content="website">
   <link rel="preload" href="assets/BarlowCondensed_700Bold.woff" as="font" type="font/woff" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <script src="innings.js" defer></script>
@@ -16,6 +18,7 @@
 </head>
 <body>
   <svg aria-hidden="true" class="sprite" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M5 3.5A1.5 1.5 0 0 1 6.5 2h7L19 7.5v13A1.5 1.5 0 0 1 17.5 22h-11A1.5 1.5 0 0 1 5 20.5Z"/><path d="M13 2v6h6M9 12h6m-6 4h5"/></symbol>
     <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 7.5 6a2.5 2.5 0 0 0 3 0L21 6"/></symbol>
     <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 17.4A9.5 9.5 0 1 1 9 21l-6 1Z"/><path d="M8 11.8h.1m3.9 0h.1m3.9 0h.1" stroke-width="2.45"/></symbol>
     <symbol id="i-github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .7A11.6 11.6 0 0 0 8.33 23.3c.58.1.8-.26.8-.57l-.02-2.16c-3.24.7-3.92-1.38-3.92-1.38-.53-1.34-1.3-1.7-1.3-1.7-1.06-.73.09-.72.09-.72 1.18.08 1.8 1.2 1.8 1.2 1.04 1.78 2.72 1.26 3.38.97.11-.75.41-1.27.74-1.55-2.58-.3-5.3-1.3-5.3-5.75 0-1.27.45-2.31 1.2-3.13-.12-.3-.52-1.5.11-3.1 0 0 .99-.31 3.2 1.2a11.1 11.1 0 0 1 5.84 0c2.21-1.51 3.19-1.2 3.19-1.2.64 1.6.24 2.8.12 3.1.75.82 1.2 1.86 1.2 3.13 0 4.47-2.73 5.45-5.32 5.74.42.36.8 1.08.8 2.18l-.01 3.17c0 .31.2.68.8.57A11.6 11.6 0 0 0 12 .7Z"/></symbol>
@@ -33,13 +36,13 @@
     <a class="logo" href="#home" aria-label="Aswin R, home"><img src="assets/ar.svg" alt="" width="75" height="42"></a>
     <nav id="main-menu" class="glass" aria-label="Portfolio navigation">
       <a href="#home" aria-current="location">Home</a>
-      <a href="#about">About</a>
       <a href="#projects">Projects</a>
+      <a href="#about">About</a>
       <a href="#highlights">Highlights</a>
       <a class="mobile-contact" href="#contact">Contact</a>
     </nav>
     <div class="header-actions">
-      <button id="sound" class="glass circle" type="button" aria-label="Stadium sound" aria-pressed="false" title="Turn on stadium sound"><i></i><i></i><i></i><i></i><i></i></button>
+      <a href="https://www.linkedin.com/in/aswin-r-847369382" target="_blank" rel="noopener noreferrer" class="glass circle linkedin" aria-label="Aswin on LinkedIn"><svg class="icon"><use href="#i-linkedin"/></svg></a>
       <a class="talk glass" href="#contact"><svg class="icon"><use href="#i-chat"/></svg>Let’s talk</a>
       <button id="menu-toggle" type="button" class="glass circle" aria-label="Open menu" aria-expanded="false" aria-controls="main-menu"><i></i><i></i></button>
     </div>
@@ -47,61 +50,30 @@
   <main>
     <section id="home" class="hero" aria-label="Home">
       <div class="match" aria-hidden="true">
-        <img class="shot" src="assets/six.webp" alt="" fetchpriority="high">
+        <img class="shot" src="assets/aswin-03.webp" alt="" fetchpriority="high">
         <div class="shade"></div>
         <canvas id="dust"></canvas>
-        <div class="flight">
-          <svg viewBox="0 0 220 210" fill="none">
-            <defs><linearGradient id="trail" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#e0fcff" stop-opacity=".9"/><stop offset=".89" stop-color="#82bcff" stop-opacity="0"/></linearGradient></defs>
-            <path d="M22 21Q112 69 195 200Q109 76 22 26Z" fill="url(#trail)"/>
-            <path d="M39 23Q127 73 212 203" stroke="url(#trail)" stroke-width="1.3" opacity=".7"/>
-          </svg>
-          <div class="ball"><i></i></div>
-        </div>
       </div>
       <div class="opener">
-        <p class="eyebrow greet"><i class="slashes"></i>Hey, I’m</p>
+        <p class="eyebrow greet"><i class="slashes"></i>Open to internships</p>
         <h1 aria-label="Aswin R"><span>ASWIN</span> <em>R<span>.</span></em></h1>
-        <p class="role">FinTech Builder <i></i> CSBS Student</p>
-        <p class="lead">I’m building <strong>FINNA</strong> with Team Insight X to help gig workers show lenders what they earn.</p>
+        <p class="role">FinTech <i></i> Product <i></i> Business Analytics</p>
+        <p class="lead">I led Team Insight X on <strong>FINNA</strong>, a credit copilot for gig workers. We won <strong>₹1 lakh</strong> at Sahamati SamvAAd 2026.</p>
         <div class="hero-actions">
           <a href="#projects" class="primary"><svg class="icon"><use href="#i-grid"/></svg>View projects</a>
-          <button class="replay" type="button" id="replay"><span class="circle glass"><svg class="icon"><use href="#i-play"/></svg></span>Replay intro</button>
+          <a href="assets/Aswin-R-Resume.pdf" class="resume glass" download><svg class="icon"><use href="#i-file"/></svg>Download résumé</a>
         </div>
       </div>
-      <div class="hero-foot">
-        <div class="socials">
-          <a href="https://www.linkedin.com/in/aswin-r-847369382" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-linkedin"/></svg></a>
-          <a href="https://github.com/ravindranaswin2007-eng" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-github"/></svg></a>
-          <a href="mailto:ravindran.aswin2007@gmail.com" aria-label="Email Aswin"><svg class="icon"><use href="#i-mail"/></svg></a>
-        </div>
-        <a href="#about" class="scroll-link"><span class="mouse"></span>Scroll to explore</a>
-        <div class="location"><svg class="icon"><use href="#i-pin"/></svg>Chennai, India <span></span><time class="local-time">IST</time></div>
-      </div>
-    </section>
-
-    <section id="about" class="page" aria-labelledby="about-heading">
-      <div class="about-grid wrap">
-        <div class="profile-art reveal">
-          <div class="portrait">
-            <div class="back-number" aria-hidden="true">06</div>
-            <img src="assets/aswin.webp" alt="Portrait of Aswin R" width="882" height="900" loading="lazy">
-            <div class="player-strip"><img src="assets/ar.svg" alt=""><span>Aswin R<small>Chennai, India</small></span></div>
-          </div>
-        </div>
-        <div class="about-text reveal">
-          <p class="eyebrow"><i class="slashes"></i>Player profile</p>
-          <h2 id="about-heading">About me<em>.</em></h2>
-          <p class="standfirst">I’m Aswin, a second-year Computer Science and Business Systems student at Rajalakshmi Institute of Technology, Chennai.</p>
-          <p>At RIT, finding last year’s question paper can mean scrolling through a semester of group chats. My team built ReWare so students could find and share those resources in one place.</p>
-          <p>Now I’m exploring a different question with Team Insight X. How can a delivery partner prove a steady income when the payouts change every week?</p>
-          <dl class="focus">
-            <div><dt>Specialisation</dt><dd>FinTech</dd></div>
-            <div><dt>Elective</dt><dd>Business Analytics</dd></div>
-            <div><dt>Team</dt><dd>Insight X</dd></div>
-          </dl>
-        </div>
-      </div>
+      <aside class="scoreboard glass" aria-label="Career scorecard">
+        <a class="score-name" href="#about" aria-label="Career scorecard. Jersey 03, not out. About Aswin">
+          <span class="jersey">03</span><span class="score-copy"><strong>Career scorecard</strong><small><i></i>Not out</small></span>
+        </a>
+        <a href="#about" class="stat study"><small>Current innings</small><strong>B.Tech <b>·</b> Year 2</strong></a>
+        <a href="#about" class="stat team"><small>Team</small><strong>Insight X</strong></a>
+        <a href="#projects" class="stat"><small>Projects</small><strong>04</strong></a>
+        <a href="#highlights" class="stat"><small>Wins</small><strong>02</strong></a>
+        <button type="button" id="replay" class="replay" aria-label="Play cricket intro" aria-haspopup="dialog"><span class="circle"><svg class="icon"><use href="#i-play"/></svg></span><span>Play intro</span></button>
+      </aside>
     </section>
 
     <section id="projects" class="page" aria-labelledby="work-heading">
@@ -117,22 +89,50 @@
           </div>
         </div>
         <div class="stage glass" id="project-stage" data-active="finna">
-          <div class="art" aria-hidden="true">
-            <div class="mock money">
-              <div class="mock-top"><b>FINNA<span>.</span></b><small>Income summary</small></div>
-              <div class="pay">Weekly earnings</div>
-              <div class="chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-              <div class="mock-end"><span>12 weeks</span><strong>Connected</strong></div>
+          <div class="art">
+            <div class="ledger">
+              <div class="ledger-head"><b>FINNA<span>.</span></b><small>Simulated data</small></div>
+              <div class="ledger-total"><span>Bank deposits</span><strong>₹7,600</strong></div>
+              <div class="amount-rail" aria-hidden="true"><i></i></div>
+              <div class="ledger-results" id="match-result" aria-live="polite">
+                <span>How much of this came from gig work?</span>
+              </div>
+              <button id="match-payouts" type="button" aria-controls="match-result" aria-pressed="false">Match platform payouts</button>
             </div>
-            <div class="mock campus"><div class="mock-top"><b>ReWare</b><small>RIT Chennai</small></div><div class="search-demo">Find a subject</div><div class="resource"><span>PDF</span> Discrete Mathematics</div><div class="resource"><span>PDF</span> Computer Organisation</div></div>
-            <div class="mock lift"><div class="mock-top"><b>LiftPassport</b><small>Elevator #104</small></div><div class="machine"><div class="gauge">06</div><div><p>3 for reuse</p><p>1 to modernise</p><p>2 to replace</p></div></div></div>
-            <div class="mock forum"><small>INDIAN FINANCIAL FORUM</small><b>Finance in<br>conversation.</b><div class="mock-end"><span>Events</span><span>Insights</span><span>Community</span></div></div>
+            <div class="mock campus" aria-hidden="true"><div class="mock-top"><b>ReWare</b><small>RIT Chennai</small></div><div class="search-demo">Find a subject</div><div class="resource"><span>PDF</span> Discrete Mathematics</div><div class="resource"><span>PDF</span> Computer Organisation</div></div>
+            <div class="mock lift" aria-hidden="true"><div class="mock-top"><b>LiftPassport</b><small>Elevator #104</small></div><div class="machine"><div class="gauge">6</div><div><p>3 for reuse</p><p>1 to modernise</p><p>2 to replace</p></div></div></div>
+            <div class="mock forum" aria-hidden="true"><small>INDIAN FINANCIAL FORUM</small><b>Finance in<br>conversation.</b><div class="mock-end"><span>Events</span><span>Insights</span><span>Community</span></div></div>
           </div>
           <div class="project-caption" aria-live="polite" aria-atomic="true">
             <h3 id="project-title">FINNA</h3>
-            <p id="project-desc">A credit copilot for gig workers whose earnings come from more than one platform.</p>
-            <button class="details-link" type="button" id="open-project">Project details <svg class="icon"><use href="#i-plus"/></svg></button>
+            <p id="project-desc">I mapped how a worker could share bank records and verify which deposits came from gig platforms.</p>
+            <button class="details-link" type="button" id="open-project">Read case study <svg class="icon"><use href="#i-plus"/></svg></button>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="page" aria-labelledby="about-heading">
+      <div class="about-grid wrap">
+        <div class="profile-art reveal">
+          <div class="portrait">
+            <div class="back-number" aria-hidden="true">03</div>
+            <img src="assets/aswin.webp" alt="Portrait of Aswin R" width="882" height="900" loading="lazy">
+            <div class="player-strip"><img src="assets/ar.svg" alt=""><span>Aswin R<small>Chennai, India</small></span></div>
+          </div>
+        </div>
+        <div class="about-text reveal">
+          <p class="eyebrow"><i class="slashes"></i>Background</p>
+          <h2 id="about-heading">About me<em>.</em></h2>
+          <p class="standfirst">I study Computer Science and Business Systems at Rajalakshmi Institute of Technology in Chennai.</p>
+          <p>I like finding the part of a problem that a product can actually solve. On campus, it was the time students spent hunting for notes. With FINNA, it was telling the difference between a delivery payout and a personal transfer.</p>
+          <p>My work spans student surveys, product requirements, prototypes and pitches. I’m looking for a team where I can keep testing ideas with the people who will use them.</p>
+          <dl class="focus">
+            <div><dt>Specialisation</dt><dd>FinTech</dd></div>
+            <div><dt>Elective</dt><dd>Business Analytics</dd></div>
+            <div><dt>Degree</dt><dd>B.Tech · CSBS</dd></div>
+          </dl>
+          <div class="toolrow"><b>Tools</b> Figma, GitHub, Vercel and Python fundamentals</div>
         </div>
       </div>
     </section>
@@ -141,7 +141,7 @@
       <div class="trophy-art" aria-hidden="true"></div>
       <div class="wrap">
         <div class="honours reveal">
-          <p class="eyebrow"><i class="slashes"></i>The scorecard</p>
+          <p class="eyebrow"><i class="slashes"></i>Awards &amp; finals</p>
           <h2 id="highlights-heading">Highlights<em>.</em></h2>
           <details open name="awards">
             <summary><svg class="icon"><use href="#i-trophy"/></svg><span>Sahamati SamvAAd 2026<small>AA Challenge winner</small></span><svg class="icon more"><use href="#i-plus"/></svg></summary>
@@ -149,11 +149,15 @@
           </details>
           <details name="awards">
             <summary><svg class="icon"><use href="#i-trophy"/></svg><span>Freshathon 2026<small>First place</small></span><svg class="icon more"><use href="#i-plus"/></svg></summary>
-            <p>Our first-year team won Freshathon with ReWare. We asked more than 170 students about sharing resources on campus.</p>
+            <p>Our team won Freshathon with ReWare. We used 170+ survey responses to shape how students could share materials and find items on campus.</p>
           </details>
           <details name="awards">
             <summary><svg class="icon"><use href="#i-trophy"/></svg><span>Made in India Hackathon<small>Finalist</small></span><svg class="icon more"><use href="#i-plus"/></svg></summary>
-            <p>I reached the Bengaluru finals with Team Insight X at the Made in India Hackathon organised by ZAI.</p>
+            <p>Team Insight X reached the Bengaluru finals with FINNA at the Made in India Hackathon organised by ZAI.</p>
+          </details>
+          <details name="awards">
+            <summary><svg class="icon"><use href="#i-trophy"/></svg><span>Pitch-a-thon 2026<small>Top 10 of 50 teams</small></span><svg class="icon more"><use href="#i-plus"/></svg></summary>
+            <p>We pitched HackBridge, a way for students to find hackathons, teammates and mentors, and placed in the top ten.</p>
           </details>
         </div>
       </div>
@@ -161,30 +165,40 @@
 
     <section class="page" id="contact" aria-labelledby="contact-heading">
       <div class="wrap reveal">
-        <p class="eyebrow"><i class="slashes"></i>Contact</p>
+        <p class="eyebrow"><i class="slashes"></i>Get in touch</p>
         <h2 id="contact-heading">Let’s talk<em>.</em></h2>
-        <p>I’m looking for internships in fintech, product and business analytics in Chennai. Have a role or a project in mind?</p>
+        <p>I’m based in Chennai and looking for an internship in product research, fintech or business analytics.</p>
         <div class="mail-box glass">
           <a href="mailto:ravindran.aswin2007@gmail.com"><svg class="icon"><use href="#i-mail"/></svg>ravindran.aswin2007@gmail.com</a>
           <button type="button" id="copy" aria-label="Copy email address" title="Copy email"><svg class="icon"><use href="#i-copy"/></svg></button>
           <span role="status" id="copied"></span>
         </div>
-        <div class="contact-links"><a href="https://www.linkedin.com/in/aswin-r-847369382" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-linkedin"/></svg>LinkedIn</a><a href="https://github.com/ravindranaswin2007-eng" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-github"/></svg>GitHub</a></div>
+        <div class="contact-links"><a href="assets/Aswin-R-Resume.pdf" download><svg class="icon"><use href="#i-file"/></svg>Résumé</a><a href="https://www.linkedin.com/in/aswin-r-847369382" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-linkedin"/></svg>LinkedIn</a><a href="https://github.com/ravindranaswin2007-eng" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-github"/></svg>GitHub</a></div>
       </div>
-      <footer><span>© 2026 Aswin R</span><a href="#home">Back to top</a></footer>
+      <footer><span>© 2026 Aswin R</span><div class="location"><svg class="icon"><use href="#i-pin"/></svg>Chennai, India <span></span><time class="local-time">IST</time></div><a href="#home">Back to top</a></footer>
     </section>
   </main>
 
   <dialog class="glass" id="project-modal" aria-labelledby="case-title">
-    <div class="case-head"><span class="eyebrow"><i class="slashes"></i>Project details</span><button class="circle glass" id="close-project" type="button" aria-label="Close project"><svg class="icon"><use href="#i-close"/></svg></button></div>
+    <div class="case-head"><span class="eyebrow"><i class="slashes"></i>Case study</span><button class="circle glass" id="close-project" type="button" aria-label="Close project"><svg class="icon"><use href="#i-close"/></svg></button></div>
     <h2 id="case-title"></h2>
     <div id="case-body"></div>
     <a target="_blank" rel="noopener noreferrer" id="case-link" class="primary"></a>
   </dialog>
 
-  <div class="intro" id="intro" hidden aria-label="Cricket opening animation">
-    <canvas id="pitch" aria-hidden="true"></canvas>
-    <button type="button" id="skip-intro" class="glass">Skip intro</button>
-  </div>
+  <dialog class="intro" id="intro" aria-label="Aswin’s cricket intro">
+    <div class="film">
+      <video id="drive" playsinline muted preload="none" aria-label="A batter plays a lofted drive for six under floodlights." src="assets/lofted-drive.mp4"></video>
+      <canvas id="pitch" hidden aria-label="A batsman plays a lofted drive for six in a floodlit stadium."></canvas>
+      <img id="ending" src="assets/finish-03.webp" alt="Aswin 03 on the back of the jersey" loading="lazy">
+      <span class="result" aria-hidden="true">SIX!</span>
+      <div class="caption"><i class="slashes"></i>ASWIN R <span>03</span></div>
+      <div class="controls">
+        <button id="sound" class="glass circle" type="button" aria-label="Stadium sound" aria-pressed="false" title="Turn on stadium sound"><i></i><i></i><i></i><i></i><i></i></button>
+        <button type="button" id="skip-intro" class="glass">Skip intro</button>
+      </div>
+      <div class="duration"></div>
+    </div>
+  </dialog>
 </body>
 </html>
